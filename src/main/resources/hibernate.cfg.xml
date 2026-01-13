@@ -1,0 +1,21 @@
+
+
+<hibernate-configuration>
+    <session-factory>
+        <!-- JDBC Database connection settings -->
+        <property name="hibernate.connection.driver_class">com.mysql.cj.jdbc.Driver</property>
+        <property name="hibernate.connection.url">jdbc:mysql://localhost:3306/product</property>
+        <property name="hibernate.connection.username">root</property>
+        <property name="hibernate.connection.password">Rama@8999</property>
+
+        <!-- Hibernate Properties -->
+        <property name="hibernate.dialect">org.hibernate.dialect.MySQLDialect</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+
+        <!-- Annotated Classes -->
+        <mapping class="com.app.model.Customer" />
+        <mapping class="com.app.model.Order" />
+        <mapping class="com.app.model.Product" />
+    </session-factory>
+</hibernate-configuration>
